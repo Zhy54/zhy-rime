@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.userdb*
+*.log
+*.bak
+*.zip
+build/
+dist/
+local/
+sync/
+user.yaml
+installation.yaml
+custom_phrase.txt
+*.custom.yaml
+rime-test-*/
+scheme/zhyrime_en.dict.yaml
+scheme/lua/zhyrime_words.txt

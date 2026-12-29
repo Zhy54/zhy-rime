@@ -1,0 +1,14 @@
+__include: luna_pinyin.schema:/
+__patch:
+  - zhyrime:/patch
+  - schema/schema_id: zhyrime_simp
+  - schema/name: "Zhy Rime · 简体 0.1.0 Beta 2"
+  - schema/version: "0.1.0-beta.2"
+  - schema/author: [Zhy54]
+  - schema/description: "基于朙月拼音的中英文输入方案"
+  - translator/prism: zhyrime_simp
+  - switches/@2/reset: 1
+  - zh_hant_tw/opencc_config: s2twp.json
+  - key_binder/bindings/@next: {when: always, accept: Control+Shift+space, select: zhyrime_tw}
+  - zhyrime.custom:/patch?
+  - zhyrime_simp.custom:/patch?

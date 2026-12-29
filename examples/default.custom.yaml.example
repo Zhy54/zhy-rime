@@ -1,0 +1,5 @@
+patch:
+  schema_list:
+    - {schema: zhyrime_simp}
+    - {schema: zhyrime_tw}
+    - {schema: luna_pinyin}

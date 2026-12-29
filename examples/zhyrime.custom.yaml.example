@@ -1,0 +1,5 @@
+# 只取消不需要的设置。改名为 zhyrime.custom.yaml 后重新部署。
+patch:
+  "english/learning": false
+  # "english/correction": false
+  # "menu/page_size": 5

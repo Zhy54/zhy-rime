@@ -1,0 +1,41 @@
+patch:
+  speller/algebra:
+    __patch:
+      - pinyin:/zh_z_bufen
+      - pinyin:/abbreviation
+      - pinyin:/spelling_correction
+      - pinyin:/key_correction
+  "punctuator/half_shape/`": ['`', '```', '‵', '‶', '‷', '′', '″', '‴', '·', '⁗']
+  "punctuator/full_shape/`": ['｀', '```', '‵', '‶', '‷', '′', '″', '‴', '·', '⁗']
+  "punctuator/half_shape/\\": ["、", "\\", "＼", "､", "/", "／", "÷"]
+  "speller/algebra/+": ["derive/^([nl])u$/$1v/", "derive/^([nl])v(e?)$/$1u$2/"]
+  "engine/processors/@before 0": "lua_processor@*zhyrime_input*processor"
+  "engine/segmentors/@before 0": "lua_segmentor@*zhyrime_input*segmentor"
+  "engine/translators/@before 0": "lua_translator@*zhyrime_input*translator"
+  "switches/@next": {name: zhyrime_english, reset: 0, states: [中文, 英文联想]}
+  zhyrime_words: {dictionary: zhyrime_en, enable_user_dict: false, enable_completion: false, enable_sentence: false}
+  "english/learning": true
+  "english/correction": true
+  "menu/page_size": 9
+  "schema/dependencies/@next": zhyrime_en
+  "key_binder/import_preset": null
+  "key_binder/bindings":
+    - {accept: Tab, send: "2", when: has_menu}
+    - {accept: minus, send: F34, when: has_menu}
+    - {accept: equal, send: F35, when: has_menu}
+  selector/bindings/F34: previous_page
+  selector/bindings/F35: next_page
+  selector/bindings/Page_Up: noop
+  selector/bindings/Page_Down: noop
+  selector/bindings/Tab: noop
+  selector/bindings/Shift+Tab: noop
+  selector/bindings/ISO_Left_Tab: noop
+  selector/linear/bindings/Tab: noop
+  selector/linear/bindings/Shift+Tab: noop
+  selector/linear/bindings/ISO_Left_Tab: noop
+  selector/vertical/bindings/Tab: noop
+  selector/vertical/bindings/Shift+Tab: noop
+  selector/vertical/bindings/ISO_Left_Tab: noop
+  selector/vertical/linear/bindings/Tab: noop
+  selector/vertical/linear/bindings/Shift+Tab: noop
+  selector/vertical/linear/bindings/ISO_Left_Tab: noop
